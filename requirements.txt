@@ -1,0 +1,11 @@
+langgraph>=0.2
+langchain-core>=0.3
+langchain-groq>=0.2
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.8
+python-dotenv>=1.0
+# notebook (optional)
+nbformat
+nbclient
+ipykernel
